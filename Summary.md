@@ -1,0 +1,3 @@
+My game is a simplified recreation of the Atari classic Space Invaders. It captures the iconic games thrill of defending the Earth against an alien invasion, the value of having a good hand eye coordination to ensure that you fire your bullets at the aliens without missing, and the wonderous high of winning tied to the pitfall of emotion that comes with being so close and still losing.
+
+I would like to thank Dr. Jamieson for helping me get started with the provided VGA base code. He helped me get moving forward in a way that allowed my entire project to be what it is today.
