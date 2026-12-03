@@ -4,7 +4,7 @@
 This is what you should get to start your game, with all the aliens, barriers, and the player icon on the screen in their starting position
 
 ## Success Screen
-
+<img width="320" height="240" alt="image1 (1)" src="https://github.com/user-attachments/assets/9fccd0af-1d37-4ecd-aac0-1dbe164b5e8d" />
 
 This is the screen you get when you win the game successfully
 
